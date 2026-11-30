@@ -15,7 +15,7 @@ HELM_VERSION := v4.3.2
 # renovate: datasource=github-releases depName=yannh/kubeconform
 KUBECONFORM_VERSION := v0.8.0
 # renovate: datasource=github-releases depName=helm-unittest/helm-unittest
-HELM_UNITTEST_VERSION := v1.2.1
+HELM_UNITTEST_VERSION := v1.3.0
 
 # Every chart is rendered and schema-validated against each of these: the
 # minor of the wds18 production cluster and the newest upstream minor.
